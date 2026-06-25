@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Стоматологическая клиника Light Clinic в Алматы | ЖК Алмалы</title>
+    <meta name="description" content="Профессиональная стоматология Light Clinic в Алматы (ЖК Алмалы). Лечение, отбеливание, имплантация. Запись на прием онлайн через WhatsApp.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fbfb',
+                            100: '#dcf4f5',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            dark: '#0f172a'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-sky-500 selection:text-white">
+
+    <!-- Плавающая кнопка WhatsApp -->
+    <a href="https://wa.me/77001000028?text=Здравствуйте!%20Хочу%20записаться%20на%20прием." 
+       target="_blank" 
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-all duration-300 flex items-center justify-center group"
+       title="Написать в WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <span class="absolute right-16 bg-white text-slate-900 text-xs font-semibold px-3 py-1.5 rounded-lg shadow-md opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none border border-slate-100">
+            Консультация в WhatsApp
+        </span>
+    </a>
+
+    <!-- Верхняя панель (Top Bar) -->
+    <div class="bg-brand-dark text-slate-400 text-xs py-2 border-b border-slate-800 hidden md:block">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center gap-6">
+                <span><i class="fa-solid fa-location-dot text-sky-400 mr-2"></i>Алматы, мкр. Акбулак, 1, д. 55 (ЖК «Алмалы»)</span>
+                <span><i class="fa-solid fa-star text-amber-400 mr-1"></i> Рейтинг 5.0 в 2ГИС</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span><i class="fa-solid fa-clock text-sky-400 mr-2"></i> Работаем без выходных до 22:00</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Навигация (Header) -->
+    <header class="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-40 transition-all duration-300">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Логотип -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="bg-gradient-to-br from-sky-400 to-blue-600 text-white p-2.5 rounded-xl text-xl font-bold shadow-md shadow-sky-100 group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-tooth"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-black text-slate-900 tracking-tight block">LIGHT CLINIC</span>
+                    <span class="text-[10px] text-slate-400 uppercase tracking-widest block -mt-1 font-bold">Стоматология Алматы</span>
+                </div>
+            </a>
+
+            <!-- Меню для десктопа и планшетов -->
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <a href="#about" class="hover:text-sky-500 transition">О клинике</a>
+                <a href="#services" class="hover:text-sky-500 transition">Услуги</a>
+                <a href="#prices" class="hover:text-sky-500 transition">Цены</a>
+                <a href="#appointment" class="hover:text-sky-500 transition">Запись</a>
+            </nav>
+
+            <!-- Контакты и кнопка -->
+            <div class="flex items-center gap-4">
+                <a href="tel:+77001000028" class="text-slate-900 font-extrabold hover:text-sky-600 transition flex items-center gap-2 text-sm md:text-base">
+                    <span class="w-8 h-8 rounded-full bg-sky-50 flex items-center justify-center text-sky-500 md:hidden">
+                        <i class="fa-solid fa-phone"></i>
+                    </span>
+                    <span class="hidden md:inline">+7 (700) 100-00-28</span>
+                </a>
+                <a href="#appointment" class="bg-sky-500 hover:bg-sky-600 text-white px-5 py-2.5 rounded-xl font-bold text-sm transition-all shadow-lg shadow-sky-500/20 hidden md:block">
+                    Записаться
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <section class="relative bg-gradient-to-b from-slate-900 via-slate-900 to-brand-dark text-white py-16 lg:py-32 overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="container mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+            <div>
+                <div class="inline-flex items-center gap-2 bg-sky-500/20 border border-sky-500/30 text-sky-300 px-4 py-1.5 rounded-full text-xs font-bold mb-6 backdrop-blur-sm uppercase tracking-wider">
+                    <i class="fa-solid fa-location-dot text-sky-400"></i> ЖК «Алмалы» • Микрорайон Акбулак
+                </div>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-black tracking-tight mb-6 leading-tight">
+                    Безупречная улыбка <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-teal-300">рядом с домом</span>
+                </h1>
+                <p class="text-base md:text-lg text-slate-300 mb-8 max-w-xl leading-relaxed">
+                    Премиальное качество лечения зубов в Алматы. Профессиональные врачи, передовое оборудование и искренняя забота о вашем комфорте.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#appointment" class="bg-sky-500 hover:bg-sky-600 text-white px-8 py-4 rounded-xl font-bold text-center transition-all shadow-xl shadow-sky-500/20 group flex items-center justify-center gap-2">
+                        Записаться онлайн <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-slate-800/60 text-center sm:text-left">
+                    <div>
+                        <p class="text-2xl md:text-3xl font-black text-sky-400">5.0</p>
+                        <p class="text-xs text-slate-400 font-medium mt-1">Рейтинг в 2ГИС</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl md:text-3xl font-black text-sky-400">22:00</p>
+                        <p class="text-xs text-slate-400 font-medium mt-1">Без выходных</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl md:text-3xl font-black text-sky-400">100%</p>
+                        <p class="text-xs text-slate-400 font-medium mt-1">Безболезненно</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Декоративная карточка для планшетов и ПК -->
+            <div class="relative justify-center hidden lg:flex">
+                <div class="w-full max-w-md bg-gradient-to-tr from-slate-800 to-slate-700 rounded-3xl p-8 shadow-2xl border border-slate-700/50 flex flex-col justify-between h-[420px] relative overflow-hidden group">
+                    <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-sky-500/10 rounded-full blur-2xl group-hover:bg-sky-500/20 transition-all duration-500"></div>
+                    <div class="flex justify-between items-start relative z-10">
+                        <div class="bg-white/10 backdrop-blur-md px-3 py-1.5 rounded-xl text-xs font-bold text-sky-300 border border-white/10">
+                            Light Clinic Almaty
+                        </div>
+                    </div>
+                    <div class="space-y-4 relative z-10">
+                        <div class="w-12 h-12 rounded-2xl bg-sky-500/20 flex items-center justify-center text-sky-400 text-xl font-bold">
+                            <i class="fa-solid fa-user-doctor"></i>
+                        </div>
+                        <h3 class="text-2xl font-black leading-tight text-white">Забота о здоровье зубов всей семьи</h3>
+                        <p class="text-sm text-slate-300">Современные стандарты стерилизации, сертифицированные материалы, опытные стоматологи-практики.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-700/50 flex items-center justify-between text-xs text-slate-400 relative z-10">
+                        <span>Лицензия №19018442</span>
+                        <span class="text-sky-400 font-bold">Клиника открыта</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок о клинике (About) -->
+    <section id="about" class="py-16 md:py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center mb-12 md:mb-16">
+                <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-4">Почему жители ЖК «Алмалы» выбирают нас?</h2>
+                <p class="text-slate-500 text-base md:text-lg">Мы создали стоматологию, в которую приятно возвращаться. Никакого страха и боли.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+                <div class="bg-slate-50 p-6 md:p-8 rounded-2xl border border-slate-100">
+                    <div class="w-12 h-12 bg-sky-100 text-sky-600 rounded-xl flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Опытные специалисты</h3>
+                    <p class="text-slate-500 text-sm">Наши врачи регулярно проходят стажировки и используют передовые протоколы лечения.</p>
+                </div>
+                <div class="bg-slate-50 p-6 md:p-8 rounded-2xl border border-slate-100">
+                    <div class="w-12 h-12 bg-sky-100 text-sky-600 rounded-xl flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-microscope"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Высокоточное оборудование</h3>
+                    <p class="text-slate-500 text-sm">Диагностика и лечение под строгим контролем цифровых технологий.</p>
+                </div>
+                <div class="bg-slate-50 p-6 md:p-8 rounded-2xl border border-slate-100">
+                    <div class="w-12 h-12 bg-sky-100 text-sky-600 rounded-xl flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-couch"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Максимальный комфорт</h3>
+                    <p class="text-slate-500 text-sm">Уютная атмосфера, вежливый персонал и удобные кресла.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги (Services) -->
+    <section id="services" class="py-16 md:py-20 bg-slate-50 border-y border-slate-100">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center mb-12 md:mb-16">
+                <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-4">Наши направления</h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <div class="w-10 h-10 bg-sky-50 text-sky-500 rounded-xl flex items-center justify-center text-lg font-bold mb-4">
+                        <i class="fa-solid fa-kit-medical"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Лечение кариеса</h3>
+                    <p class="text-slate-500 text-xs md:text-sm mb-4">Восстановление зуба световыми композитами премиум-класса.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <div class="w-10 h-10 bg-sky-50 text-sky-500 rounded-xl flex items-center justify-center text-lg font-bold mb-4">
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Профгигиена</h3>
+                    <p class="text-slate-500 text-xs md:text-sm mb-4">Удаление налета ультразвуком + Air Flow. Безопасное отбеливание.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <div class="w-10 h-10 bg-sky-50 text-sky-500 rounded-xl flex items-center justify-center text-lg font-bold mb-4">
+                        <i class="fa-solid fa-tooth"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Имплантация</h3>
+                    <p class="text-slate-500 text-xs md:text-sm mb-4">Установка надежных имплантов, циркониевых коронок и виниров.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <div class="w-10 h-10 bg-sky-50 text-sky-500 rounded-xl flex items-center justify-center text-lg font-bold mb-4">
+                        <i class="fa-solid fa-baby"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Детская стоматология</h3>
+                    <p class="text-slate-500 text-xs md:text-sm mb-4">Бережное лечение молочных зубов без слез и страха.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПРАЙС-ЛИСТ -->
+    <section id="prices" class="py-16 md:py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center mb-12 md:mb-16">
+                <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-4">Стоимость услуг</h2>
+                <p class="text-slate-500">Честные и прозрачные цены. Точная стоимость рассчитывается на бесплатной консультации.</p>
+            </div>
+            <div class="max-w-3xl mx-auto bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden shadow-sm">
+                <div class="divide-y divide-slate-200/60">
+                    <div class="p-4 md:p-5 flex justify-between items-center bg-slate-100/50 font-bold text-slate-900 text-sm md:text-base">
+                        <span>Услуга</span>
+                        <span>Стоимость</span>
+                    </div>
+                    <div class="p-4 md:p-5 flex justify-between items-center text-sm md:text-base">
+                        <span class="font-medium text-slate-900">Консультация стоматолога</span>
+                        <span class="font-bold text-sky-600 whitespace-nowrap">Бесплатно</span>
+                    </div>
+                    <div class="p-4 md:p-5 flex justify-between items-center text-sm md:text-base">
+                        <span class="font-medium text-slate-900">Лечение кариеса</span>
+                        <span class="font-bold text-slate-700 whitespace-nowrap">от 15 000 ₸</span>
+                    </div>
+                    <div class="p-4 md:p-5 flex justify-between items-center text-sm md:text-base">
+                        <span class="font-medium text-slate-900">Комплексная профгигиена (AirFlow)</span>
+                        <span class="font-bold text-slate-700 whitespace-nowrap">от 18 000 ₸</span>
+                    </div>
+                    <div class="p-4 md:p-5 flex justify-between items-center text-sm md:text-base">
+                        <span class="font-medium text-slate-900">Простое удаление зуба</span>
+                        <span class="font-bold text-slate-700 whitespace-nowrap">от 10 000 ₸</span>
+                    </div>
+                    <div class="p-4 md:p-5 flex justify-between items-center text-sm md:text-base">
+                        <span class="font-medium text-slate-900">Коронка из диоксида циркония</span>
+                        <span class="font-bold text-slate-700 whitespace-nowrap">от 65 000 ₸</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма записи -->
+    <section id="appointment" class="py-16 md:py-20 bg-slate-900 text-white">
+        <div class="container mx-auto px-4 max-w-lg">
+            <h2 class="text-3xl font-black text-center mb-8">Онлайн запись</h2>
+            <div class="bg-slate-800 p-6 md:p-8 rounded-3xl border border-slate-700 shadow-xl">
+                <form id="waForm" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-400 mb-1">Ваше имя</label>
+                        <input type="text" id="clientName" required class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-sky-500 transition">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-400 mb-1">Какая услуга интересует?</label>
+                        <select id="clientService" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-sky-500 transition">
+                            <option value="Консультация">Бесплатная консультация</option>
+                            <option value="Лечение">Лечение зубов</option>
+                            <option value="Чистка">Чистка / Отбеливание</option>
+                            <option value="Удаление">Удаление зуба</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full bg-sky-500 hover:bg-sky-600 text-white py-4 rounded-xl font-bold mt-4 transition-colors flex justify-center items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl"></i> Отправить в WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал (Footer) -->
+    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-800">
+        <div class="container mx-auto px-4 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-6 text-sm">
+            <div>
+                <p class="font-bold text-white text-lg mb-1">Light Clinic Almaty</p>
+                <p><i class="fa-solid fa-location-dot text-sky-500 mr-1"></i> ЖК «Алмалы», мкр. Акбулак, 1, д. 55</p>
+                <p class="mt-2 text-xs">Лицензия №19018442. Клиника открыта.</p>
+            </div>
+            <div class="text-center md:text-right">
+                <a href="tel:+77001000028" class="text-xl font-bold text-white block mb-2 hover:text-sky-500 transition">+7 (700) 100-00-28</a>
+                <p class="text-xs">Ежедневно: 09:00 - 22:00</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипт для работы формы WhatsApp -->
+    <script>
+        document.getElementById('waForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            let name = document.getElementById('clientName').value;
+            let service = document.getElementById('clientService').value;
+            let text = `Здравствуйте! Меня зовут ${name}. Я хочу записаться к вам в клинику. Меня интересует: ${service}.`;
+            let url = `https://wa.me/77001000028?text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank');
+        });
+    </script>
+</body>
+</html>
